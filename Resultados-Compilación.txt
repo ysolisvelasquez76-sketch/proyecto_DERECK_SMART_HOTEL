@@ -1,0 +1,5 @@
+﻿Compilación iniciada a las 19:45...
+1>------ Operación Compilar iniciada: Proyecto: DERECK SMART HOTEL, configuración: Debug Any CPU ------
+1>  DERECK SMART HOTEL -> C:\Users\USER\source\repos\DERECK SMART HOTEL\DERECK SMART HOTEL\bin\Debug\DERECK SMART HOTEL.exe
+========== Compilación: 1 correcto, 0 erróneo, 0 actualizado, 0 omitido ==========
+========== Compilar completado a las 19:45 y tardó 13,634 segundos ==========
